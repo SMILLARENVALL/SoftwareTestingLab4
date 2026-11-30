@@ -30,8 +30,8 @@ public class Search {
         try {
             searchInFile(word, file);
         } catch (FileNotFoundException e) {
-            // TODO Auto-generated catch block
-            e.printStackTrace();
+            System.err.println("Error: Could not find file: " + file);
+
         }
     }
 }
