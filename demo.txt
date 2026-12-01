@@ -1,0 +1,5 @@
+I have a cat.
+I have a dog.
+My cat is sleeping.
+CAT is a word.
+I love programming.

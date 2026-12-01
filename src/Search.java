@@ -30,8 +30,8 @@ public class Search {
         try {
             searchInFile(word, file);
         } catch (FileNotFoundException e) {
-            System.err.println("Error: Could not find file: " + file);
-
+            System.err.println("Error: Could not open file: " + file);
+            System.exit(1);
         }
     }
 }
